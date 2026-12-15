@@ -6,70 +6,35 @@ using namespace std;
 
 int main()
 {
-     DynamicArray arr;
+     // Integer Testing
+    DynamicArray<int> arr1;
 
-    arr.pushBack(10);
-    arr.pushBack(20);
-    arr.pushBack(30);
-    arr.pushBack(40);
-    arr.pushBack(50);
-    arr.pushBack(600);
-    arr.pushBack(390);
-    for(int i = 0 ; i < 5 ; i++)
-    {
-        arr.pushBack(i*10);
-    }
+    arr1.pushBack(10);
+    arr1.pushBack(20);
+    arr1.pushBack(30);
+
+    cout << "Integer Array: ";
+    arr1.display();
    
 
-    arr.display();
-    arr.clear();
-    arr.pushBack(100);
-    arr.pushBack(200);
-    arr.display();
-    cout<< "capcaity of current array : "<< arr.getCapacity()<<endl;
-    cout<<"size of current array : "<<arr.getSize()<<endl;
-    cout<<"array is empty?? "<< arr.isEmpty();
+    // Double Testing
+    DynamicArray<double> arr2;
 
-    int value = arr.getIndex(1);
-        if(value == -1)
-        {
-            cout << "element is not present in the array" << endl;
-        }
-        else
-        {
-            cout << "number at index : " << value << endl;
-        }
+    arr2.pushBack(10.5);
+    arr2.pushBack(20.75);
+    arr2.pushBack(30.25);
 
-        if(arr.set(2, 99))
-            {
-                cout << "Element updated successfully!" << endl;
-            }
-            else
-            {
-                cout << "Invalid index!" << endl;
-            }
+    cout << "Double Array: ";
+    arr2.display();
 
-            arr.display();
-    
-            if(arr.insert(2, 99))
-                {
-                    cout << "Element inserted successfully!" << endl;
-                }
-                else
-                {
-                    cout << "Invalid index!" << endl;
-                }
+      // String Testing
+    DynamicArray<string> arr3;
 
-                arr.display();
+    arr3.pushBack("Hello");
+    arr3.pushBack("ProDS");
+    arr3.pushBack("C++");
 
-        if(arr.remove(2))
-                {
-                    cout << "Element removed successfully!" << endl;
-                }
-                else
-                {
-                    cout << "Invalid index!" << endl;
-                }
-        arr.display();
+    cout << "String Array: ";
+    arr3.display();
     return 0;
 }
