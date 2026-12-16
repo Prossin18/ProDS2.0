@@ -148,6 +148,19 @@ public:
 
         return true;
     }
+
+    DynamicArray(const DynamicArray& other)
+        {
+            size = other.size;
+            capacity = other.capacity;
+
+            data = new T[capacity];
+
+            for(int i = 0; i < size; i++)
+            {
+                data[i] = other.data[i];
+            }
+        }
 };
 
 #endif
