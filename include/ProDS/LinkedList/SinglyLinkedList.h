@@ -9,4 +9,24 @@ class Node
 
 }
 
+class SinglyLinkedList
+{
+private:
+    Node* head;
+
+public:
+    SinglyLinkedList()
+    {
+        head = nullptr;
+    }
+
+    void InserAtBegining(int val)
+    {
+        Node* newnode = new Node();
+        newnode->data = val;
+        newnode->next = head;
+        head = newnode;
+    }
+};
+
 #endif
