@@ -1,6 +1,7 @@
 
 #include <iostream>
-#include "DynamicArray.h"
+#include "include/ProDS/Array/DynamicArray.h"
+#include "include/ProDS/LinkedList/SinglyLinkedList.h"
 using namespace std;
 int main()
 {
