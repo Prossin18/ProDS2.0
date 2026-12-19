@@ -43,7 +43,11 @@ void testSinglyLinkedList()
     list.InsertAtBegining(20);
     list.InsertAtBegining(30);
     list.InsertAtEnd(40);
-    cout<< " Singly Linked List : ";
+    cout<<"linked list before deleting  :" <<endl;
+    list.display();
+    cout<<endl;
+    list.DeleteAtBegining();
+    cout<< "Singly Linked List after deletion at beginning : ";
     list.display();
     cout<<endl;
 

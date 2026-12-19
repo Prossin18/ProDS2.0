@@ -61,6 +61,19 @@ public:
         curr->next = newnode;
 
     }
+
+    void DeleteAtBegining()
+    {
+        Node* curr = head;
+        if(head == nullptr)
+            {
+                cout<<"linked list is empty"<<endl;
+                return;
+                
+            }
+        head = head->next;
+        delete curr;
+    }
 };
 
 #endif
